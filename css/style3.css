@@ -1,8 +1,8 @@
 
 @font-face {
 
-    font-family: 'Futura';
-    src: url('fonts/Futura Medium.ttf') format('truetype');
+    font-family: 'Jost';
+    src: url('../fonts/Jost/Jost-VariableFont_wght.ttf') format('truetype');
     font-style: normal;
     font-display: swap;
 
@@ -42,7 +42,7 @@ a:hover {
 
 html {
 
-    font-family: 'Futura';
+    font-family: 'Jost';
     scroll-behavior: smooth;
     background: black;
 
